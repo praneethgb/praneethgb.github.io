@@ -87,13 +87,11 @@ a:focus-visible {
 
 .nav-links a:hover,
 .nav-links a:focus-visible,
-.nav-links a[aria-current="page"],
-.nav-links a.is-featured {
+.nav-links a[aria-current="page"] {
     color: var(--accent-dark);
 }
 
-.nav-links a[aria-current="page"],
-.nav-links a.is-featured {
+.nav-links a[aria-current="page"] {
     font-weight: 700;
 }
 
